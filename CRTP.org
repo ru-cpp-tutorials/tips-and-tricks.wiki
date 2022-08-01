@@ -1,4 +1,5 @@
-#+title: CRTP
+#+title: Идиома CRTP
+#+author: Daniil Shvalov
 #+language: ru
 #+export_file_name: ../wiki/crtp.md
 
