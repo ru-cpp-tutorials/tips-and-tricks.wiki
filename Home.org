@@ -1,4 +1,4 @@
 #+html: <h1 align=center>Интересные заметки о C++</h1>
 
 *** Статьи
-- [[./CRTP.org][Идиома CRTP]]
+- [[/CRTP][Идиома CRTP]]
